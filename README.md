@@ -1,59 +1,29 @@
-Futurexa Solutions – Company Website
-Overview
+# Futurexa Solutions – Company Website
 
-Official company website built as a full-stack Next.js application with a public site and a secure admin panel. Developed end-to-end as a solo project with production-level authentication, APIs, and database integration.
+## Overview
+Full-stack company website built **end-to-end as a solo project** from a figma design.
 
-Role
+## Tech Stack
+- **Frontend:** Next.js 16, TypeScript, Tailwind CSS
+- **Backend:** Next.js API Routes, MongoDB Atlas
+- **Auth & Security:** NextAuth.js, protected admin routes and APIs
 
-Solo Developer
+## Features
+- Responsive public website
+- Secure admin panel for content management
+- Server-side rendering for performance
+- Caching layer applied
 
-Frontend, backend, admin panel, APIs, database, and deployment
+## Role
+- Built whole site **frontend, backend, admin panel, auth, and database** solo
 
-Tech Stack
+## Live
+[https://futurexasolutions.com](https://futurexasolutions.com)
 
-Next.js (v16.0.10), TypeScript, Tailwind CSS
+## Source Code
+Private due to company policy
 
-Next.js API Routes (full-stack in one project)
-
-NextAuth.js (authentication & route protection)
-
-MongoDB Atlas
-
-Caching & server-side data fetching
-
-Key Features
-
-Responsive company website
-
-Secure admin panel for content management
-
-Protected admin routes and APIs
-
-MongoDB-backed CRUD operations
-
-Performance optimization using caching
-
-Security
-
-Authentication and authorization via NextAuth
-
-Admin-only access to protected routes and APIs
-
-Environment-based configuration for sensitive data
-
-Challenges & Learnings
-
-Built backend, authentication, and database integration for the first time
-
-Implemented secure API access and admin-only workflows
-
-Improved performance by identifying and caching expensive operations
-
-Live
-
-https://futurexasolutions.com
-
-Source Code
-
-Private (company project)
+## What I’d Improve Next
+- Better admin UX and input validation
+- Remove minor issues about Macbooks display
 
